@@ -9,10 +9,10 @@ setCookie(cookiename, cooke value, days till expire)
 
  * tell(what to say) // just window.alert
 
-*ask(what to say) // returns window.promt
+* ask(what to say) // returns window.promt
 
-*conf(what to say) // return  window.confirm
+* conf(what to say) // return  window.confirm
 
-*split(string) //returns string split each chraracter
+* split(string) //returns string split each chraracter
 
-*logc(to log) // console.log
+* logc(to log) // console.log
