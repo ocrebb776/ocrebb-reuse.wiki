@@ -26,4 +26,7 @@ setCookie(cookiename, cooke value, days till expire)
 
 # string
 * split(string) //returns string split each chraracter
+* acsii(letter) // gets ascii value of 1 letter
+* acsii(number) // gets ascii output from 1 number 
+* revs(string) // reverses string
 
