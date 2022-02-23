@@ -29,4 +29,5 @@ setCookie(cookiename, cooke value, days till expire)
 * acsii(letter) // gets ascii value of 1 letter
 * acsii(number) // gets ascii output from 1 number 
 * revs(string) // reverses string
+* change(source,what to replace,what with) // replaces
 
