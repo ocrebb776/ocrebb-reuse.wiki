@@ -9,6 +9,8 @@ setCookie(cookiename, cooke value, days till expire)
 
  getCookie(cookiename) 
 
+***
+# change content
  changeid(id of element, what to change it to)
 
 ***
